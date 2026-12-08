@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto - Heladería Creamarte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="contenedor">
+      <a class="logo" href="index.html">🍦 Creamarte</a>
+      <nav><ul><li><a href="index.html">Inicio</a></li><li><a href="productos.html">Productos</a></li><li><a href="quienes-somos.html">¿Quiénes somos?</a></li><li><a href="contacto.html" class=activo>Contacto</a></li></ul></nav>
+    </div>
+  </header>
+
+  <div class="portada">
+    <h1>Contáctanos</h1>
+    <p>¿Tienes una pregunta o un pedido? Déjanos tu mensaje. También puedes escribirnos a creamarte7@gmail.com</p>
+  </div>
+
+  <section>
+    <div class="contenedor">
+      <form id="form-contacto" novalidate>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre">
+        <span class="error" id="e-nombre">Escribe tu nombre.</span>
+
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" name="correo">
+        <span class="error" id="e-correo">Escribe un correo válido.</span>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+        <span class="error" id="e-mensaje">Escribe tu mensaje.</span>
+
+        <div class="botones">
+          <button type="submit" class="boton">Enviar</button>
+          <button type="reset" class="boton gris">Borrar</button>
+        </div>
+        <p class="aviso-form" id="gracias">¡Gracias! Se abrió tu correo con el mensaje listo para enviar.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="contenedor">
+      <p class="academico">Este portal es realizado con fines académicos.</p>
+      <p>Página creada por: Maire Colina y Keilyn Vasquez</p>
+      <a class="uni" href="http://www.unicartagena.edu.co/" target="_blank" rel="noopener">
+        <img src="logounicartagena.jpg" alt="Logo Universidad de Cartagena"> Universidad de Cartagena
+      </a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
